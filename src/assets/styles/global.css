@@ -8,13 +8,13 @@
   --color-link: #2563EB;
   --color-blue: #3B82F6;
   --color-bg: #FFFFFF;
-  --color-bg-card: #F9FAFB;
-  --color-bg-code: #F3F4F6;
-  --color-text: #111827;
-  --color-text-secondary: #6B7280;
-  --color-text-muted: #9CA3AF;
-  --color-border: #E5E7EB;
-  --color-border-strong: #D1D5DB;
+  --color-bg-card: #fbfcff;
+  --color-bg-code: #eef2f8;
+  --color-text: #14243d;
+  --color-text-secondary: #64738a;
+  --color-text-muted: #8a96a8;
+  --color-border: #e2e8f2;
+  --color-border-strong: #d5dfed;
   --color-danger: #DC2626;
   --color-success: #16A34A;
   --color-warning: #D97706;
@@ -81,17 +81,10 @@ pre {
 
 .mode-card {
   background: var(--color-bg-card);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-  padding: 24px;
-  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid #e0e7f2;
+  border-radius: 10px;
+  padding: 16px;
   height: 100%;
-}
-
-.mode-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-  border-color: var(--color-brand);
 }
 
 .mode-card-title {
@@ -324,10 +317,6 @@ pre {
   background: var(--color-primary-light);
   color: #fff;
 }
-
-.medal-gold::before { content: '\1F947'; margin-right: 4px; }
-.medal-silver::before { content: '\1F948'; margin-right: 4px; }
-.medal-bronze::before { content: '\1F949'; margin-right: 4px; }
 
 @media (max-width: 768px) {
   .section { padding: 40px 16px; }

@@ -8,7 +8,7 @@
             <svg v-if="method.icon === 'results'" viewBox="0 0 20 20"><path d="M5 2h7l3 3v13H5zM12 2v4h3M8 10h4M8 13h4" /></svg>
             <svg v-else viewBox="0 0 20 20"><path d="m6 6-4 4 4 4M14 6l4 4-4 4M11 4 9 16" /></svg>
           </span>
-          <h3>{{ method.name }} evaluation</h3>
+          <h3>{{ method.name }} Evaluation</h3>
         </div>
         <p class="method-description">{{ method.description }}</p>
         <span class="detail-label">ATTACHMENT</span>

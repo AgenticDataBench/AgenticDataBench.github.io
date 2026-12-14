@@ -7,8 +7,30 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "320B",
     "date": "Sep 28, 2026",
-    "test": 48.2896401434076,
-    "dev": 50.64
+    "dev": 49.7732476208466,
+    "test": 48.20997144219095
+  },
+  {
+    "agent": "DA-Agent",
+    "agentAffiliation": "CAS",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/yiyihum/da-code",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.23186797291643,
+    "test": 48.060975028545066
+  },
+  {
+    "agent": "Codex",
+    "agentAffiliation": "OpenAI",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://github.com/openai/codex",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 47.48334510016562,
+    "test": 47.4997225996759
   },
   {
     "agent": "AiWork",
@@ -18,41 +40,8 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "1T",
     "date": "Sep 7, 2026",
-    "test": 47.903705290687306,
-    "dev": 49.42
-  },
-  {
-    "agent": "Codex",
-    "agentAffiliation": "OpenAI",
-    "model": "Kimi-K2.5",
-    "modelAffiliation": "Kimi",
-    "code": "https://github.com/openai/codex",
-    "size": "1T",
-    "date": "Jul 02, 2026",
-    "dev": 50.0635801623233,
-    "test": 47.786134997772436
-  },
-  {
-    "agent": "Smolagents",
-    "agentAffiliation": "Huggingface",
-    "model": "Claude Sonnet 4.6",
-    "modelAffiliation": "Anthropic",
-    "code": "https://github.com/huggingface/smolagents",
-    "size": "UNK",
-    "date": "Jul 02, 2026",
-    "dev": 47.41514554868755,
-    "test": 47.43101403849967
-  },
-  {
-    "agent": "DA-Agent",
-    "agentAffiliation": "CAS",
-    "model": "Claude Sonnet 4.6",
-    "modelAffiliation": "Anthropic",
-    "code": "https://github.com/yiyihum/da-code",
-    "size": "UNK",
-    "date": "Jul 02, 2026",
-    "dev": 46.585000484289445,
-    "test": 47.29890968929158
+    "dev": 45.480587316260895,
+    "test": 46.65303168240054
   },
   {
     "agent": "Smolagents",
@@ -62,8 +51,19 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 48.2504772956824,
-    "test": 46.75826728898737
+    "dev": 47.59197678739563,
+    "test": 45.770094802567925
+  },
+  {
+    "agent": "Smolagents",
+    "agentAffiliation": "Huggingface",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/huggingface/smolagents",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.278028911877534,
+    "test": 45.31351253063846
   },
   {
     "agent": "DA-Agent",
@@ -73,8 +73,8 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 44.027725287731066,
-    "test": 46.392071318302
+    "dev": 43.35969939170396,
+    "test": 45.11484536362379
   },
   {
     "agent": "Claude Code",
@@ -84,8 +84,30 @@
     "code": "#",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 48.306737655253784,
-    "test": 44.826739053386135
+    "dev": 47.475055531776015,
+    "test": 44.96074023517558
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "#",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 40.308082354864574,
+    "test": 43.23547513282946
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "#",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 43.948248455042005,
+    "test": 42.435704202082015
   },
   {
     "agent": "Smolagents",
@@ -95,30 +117,8 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 44.689510829860154,
-    "test": 43.90922125420104
-  },
-  {
-    "agent": "Claude Code",
-    "agentAffiliation": "Anthropic",
-    "model": "Qwen3.5-397B-A17B",
-    "modelAffiliation": "Tongyi Lab, Alibaba Group",
-    "code": "#",
-    "size": "397B",
-    "date": "Jul 02, 2026",
-    "dev": 40.80905073230332,
-    "test": 43.36996959054678
-  },
-  {
-    "agent": "Claude Code",
-    "agentAffiliation": "Anthropic",
-    "model": "Kimi-K2.5",
-    "modelAffiliation": "Kimi",
-    "code": "#",
-    "size": "1T",
-    "date": "Jul 02, 2026",
-    "dev": 45.7746011693113,
-    "test": 42.773098832536746
+    "dev": 43.23888830727615,
+    "test": 41.52052196760848
   },
   {
     "agent": "Codex",
@@ -128,8 +128,8 @@
     "code": "https://github.com/openai/codex",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 39.92004370345518,
-    "test": 42.096357824544654
+    "dev": 38.17911247737202,
+    "test": 40.04434344756283
   },
   {
     "agent": "DA-Agent",
@@ -139,8 +139,8 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 47.498001689993316,
-    "test": 40.47484635901934
+    "dev": 44.57061868089147,
+    "test": 39.22504568870921
   },
   {
     "agent": "Codex",
@@ -150,17 +150,7 @@
     "code": "https://github.com/openai/codex",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 32.099503543078555,
-    "test": 32.03107968975856
-  },
-  {
-    "agent": "Genius Lab",
-    "agentAffiliation": "DIGITS PGEO",
-    "model": "Qwen3.8-27B",
-    "modelAffiliation": "Tongyi Lab, Alibaba Group",
-    "code": "#",
-    "size": "27B",
-    "date": "Nov 02, 2026",
-    "dev": 42.95
+    "dev": 32.08535833408789,
+    "test": 31.58912105846823
   }
 ]

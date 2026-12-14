@@ -41,15 +41,21 @@
 
         <div class="hero-links">
           <a href="https://huggingface.co/datasets/shawnzzzh/AgenticDataBench" target="_blank" rel="noopener noreferrer" class="hero-link">
-            📦 Dataset
+            <svg viewBox="0 0 20 20" class="link-icon" aria-hidden="true"><ellipse cx="10" cy="5.5" rx="6" ry="2.2" /><path d="M4 5.5v9c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2v-9M4 10c0 1.2 2.7 2.2 6 2.2s6-1 6-2.2" /></svg>
+            Dataset
           </a>
           <a href="https://arxiv.org/abs/2607.01647" target="_blank" rel="noopener noreferrer" class="hero-link">
-            📄 Paper
+            <svg viewBox="0 0 20 20" class="link-icon" aria-hidden="true"><path d="M5 2.5h7l3 3v12H5zM12 2.5v3.5h3M8 10h4M8 13h4" /></svg>
+            Paper
           </a>
           <a href="https://github.com/AgenticDataBench/AgenticDataBench" target="_blank" rel="noopener noreferrer" class="hero-link">
-            💻 Code
+            <svg viewBox="0 0 20 20" class="link-icon" aria-hidden="true"><path d="m6.5 6.5-3.5 3.5 3.5 3.5M13.5 6.5l3.5 3.5-3.5 3.5M11 4.5 9 15.5" /></svg>
+            Code
           </a>
-          <router-link :to="{ path: '/', hash: '#citation' }" class="hero-link">📚 Cite us</router-link>
+          <router-link :to="{ path: '/', hash: '#citation' }" class="hero-link">
+            <svg viewBox="0 0 20 20" class="link-icon" aria-hidden="true"><path d="M3 4.5h5a2 2 0 0 1 2 2v9.5a1.5 1.5 0 0 0-1.5-1.5H3zM17 4.5h-5a2 2 0 0 0-2 2v9.5a1.5 1.5 0 0 1 1.5-1.5H17z" /></svg>
+            Cite us
+          </router-link>
         </div>
       </section>
 
@@ -59,8 +65,8 @@
         <ul class="news-list">
           <li v-if="latestVersion" class="update-news">
             <div class="news-update-meta"><span class="release-badge">{{ latestVersion.id }} RELEASE</span><time :datetime="latestVersion.date">{{ formatReleaseDate(latestVersion.date) }}</time></div>
-            <h3 class="news-title">Updated evaluator.<br />Refreshed leaderboard.</h3>
-            <p class="news-paper">Improved table scoring and re-evaluated results. Browse the latest scores or revisit the original leaderboard.</p>
+            <h3 class="news-title">{{ latestVersion.title }}</h3>
+            <p class="news-paper">{{ latestVersion.summary }} Browse the latest scores or revisit archived releases.</p>
             <button type="button" class="text-button" @click="historyOpen = true">See what changed <span aria-hidden="true">→</span></button>
           </li>
           <li class="publication-news">
@@ -82,13 +88,23 @@
         </p>
         <div class="modes-grid">
           <div class="mode-card">
-            <h3 class="mode-card-title">🎯 DevSet Evaluation</h3>
+            <h3 class="mode-card-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><circle cx="10" cy="10" r="7" /><circle cx="10" cy="10" r="3.5" /><circle cx="10" cy="10" r="1" fill="currentColor" stroke="none" /></svg>
+              </span>
+              DevSet Evaluation
+            </h3>
             <p class="mode-card-desc">
               Evaluate agents on the standard DevSet benchmark. Submit a .jsonl results file via email and get accuracy scores across skills and domains.
             </p>
           </div>
           <div class="mode-card">
-            <h3 class="mode-card-title">🚀 TestSet Evaluation</h3>
+            <h3 class="mode-card-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><rect x="2.5" y="4" width="15" height="12" rx="2" /><path d="m6.5 8 2.5 2-2.5 2M10.5 12h3" /></svg>
+              </span>
+              TestSet Evaluation
+            </h3>
             <p class="mode-card-desc">
               Submit your agent code archive via email for sandboxed execution and evaluation.
               The system captures execution traces for detailed analysis.
@@ -102,19 +118,39 @@
         <h2 class="section-heading">Benchmark Data</h2>
         <div class="benchmark-grid">
           <div class="benchmark-item">
-            <h3 class="benchmark-title">📁 Datasets</h3>
+            <h3 class="benchmark-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><path d="M3 5.5a1.5 1.5 0 0 1 1.5-1.5h3.8l1.7 2h5.5A1.5 1.5 0 0 1 17 7.5v7a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 14.5z" /></svg>
+              </span>
+              Datasets
+            </h3>
             <p class="benchmark-desc">Download from HuggingFace → <a href="https://huggingface.co/datasets/shawnzzzh/AgenticDataBench" target="_blank" rel="noopener noreferrer"><code>testbed/datasets/</code></a></p>
           </div>
           <div class="benchmark-item">
-            <h3 class="benchmark-title">🛠️ Skills</h3>
+            <h3 class="benchmark-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><path d="M3.5 10.5V4.5a1 1 0 0 1 1-1h6l6.2 6.2a1 1 0 0 1 0 1.4l-4.6 4.6a1 1 0 0 1-1.4 0z" /><circle cx="7.2" cy="7.2" r="1" fill="currentColor" stroke="none" /></svg>
+              </span>
+              Skills
+            </h3>
             <p class="benchmark-desc"><a href="https://github.com/AgenticDataBench/AgenticDataBench/blob/main/skill_cluster/data/skill-descriptions.jsonl" target="_blank" rel="noopener noreferrer"><code>skill_cluster/data/skill-descriptions.jsonl</code></a></p>
           </div>
           <div class="benchmark-item">
-            <h3 class="benchmark-title">📋 Tasks</h3>
+            <h3 class="benchmark-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><rect x="4" y="4" width="12" height="13.5" rx="1.5" /><path d="M7.5 2.5h5v2.5h-5zM7 9.5h6M7 13h4" /></svg>
+              </span>
+              Tasks
+            </h3>
             <p class="benchmark-desc"><a href="https://github.com/AgenticDataBench/AgenticDataBench/tree/main/testbed/tasks" target="_blank" rel="noopener noreferrer"><code>testbed/tasks</code></a></p>
           </div>
           <div class="benchmark-item">
-            <h3 class="benchmark-title">✅ Ground-truth</h3>
+            <h3 class="benchmark-title">
+              <span class="card-icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="card-icon"><circle cx="10" cy="10" r="7" /><path d="m7 10.2 2 2 4-4.2" /></svg>
+              </span>
+              Ground-truth
+            </h3>
             <p class="benchmark-desc"><a href="https://github.com/AgenticDataBench/AgenticDataBench/tree/main/testbed/gold" target="_blank" rel="noopener noreferrer"><code>testbed/gold</code></a></p>
           </div>
         </div>
@@ -138,8 +174,11 @@
           if you like this project.
         </p>
         <div class="citation-toolbar">
-          <span>BibTeX</span>
-          <a-button size="small" @click="copyCitation">Copy BibTeX</a-button>
+          <span class="citation-label">BIBTEX</span>
+          <button type="button" class="copy-bibtex" @click="copyCitation">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="10" rx="1.5" /><path d="M12 7V3H3v10h4" /></svg>
+            Copy BibTeX
+          </button>
         </div>
         <pre class="citation-block" tabindex="0" aria-label="BibTeX citation"><code>{{ citation }}</code></pre>
       </section>
@@ -154,7 +193,7 @@
         <p class="leaderboard-intro">Compare data agents across real-world tasks.</p>
 
         <div v-if="manifest" class="version-toolbar">
-          <div class="version-control"><label for="leaderboard-version">Evaluator version</label>
+          <div class="version-control"><label for="leaderboard-version">Benchmark version</label>
             <select id="leaderboard-version" :value="selectedVersionId" @change="selectVersion(($event.target as HTMLSelectElement).value)">
               <option v-for="version in manifest.versions" :key="version.id" :value="version.id">{{ version.id }} · {{ version.label }}{{ version.id === manifest.defaultVersion ? ' (Latest)' : '' }}</option>
             </select>
@@ -164,8 +203,8 @@
 
         <div v-if="selectedVersion" :class="['release-summary', { archived: !isCurrent }]">
           <span class="release-icon" aria-hidden="true">{{ isCurrent ? '↗' : '◷' }}</span>
-          <div><strong>{{ isCurrent ? 'A more accurate evaluation.' : 'Original scores, preserved.' }}</strong>
-            <p>{{ isCurrent ? 'Updated table comparisons. Same tasks, re-scored outputs.' : 'This snapshot uses the original evaluator.' }}
+          <div><strong>{{ isCurrent ? selectedVersion.title : `Historical ${selectedVersion.id} scores, preserved.` }}</strong>
+            <p>{{ isCurrent ? selectedVersion.summary : `This snapshot uses the ${selectedVersion.id} release.` }}
               <button v-if="isCurrent" type="button" class="text-button" @click="historyOpen = true">What changed?</button>
               <button v-else type="button" class="text-button" @click="selectVersion(manifest!.defaultVersion)">View latest →</button>
             </p>
@@ -188,7 +227,7 @@
         <div v-else-if="loading" class="loading-state"><a-spin /><p>Loading leaderboard versions…</p></div>
         <Leaderboard v-else-if="selectedVersion" :data="leaderboardData" :previous-data="previousData" :previous-version-id="previousVersion?.id" :split="split" :search="search" :show-changes="Boolean(previousVersion) && showChanges" />
 
-        <div v-if="selectedVersion" class="lb-note"><span class="note-label">ABOUT THESE SCORES</span><p>Accuracy is the mean task score on the selected split, shown as a percentage. Rankings are computed within each evaluator version.</p>
+        <div v-if="selectedVersion" class="lb-note"><span class="note-label">ABOUT THESE SCORES</span><p>Accuracy is the mean task score on the selected split, shown as a percentage. Rankings are computed within each benchmark version.</p>
           <p class="coverage-note">{{ selectedVersion.notice }}</p>
         </div>
         <div class="leaderboard-footer"><span>Have a data agent to evaluate?</span><button type="button" class="text-button submission-trigger" @click="submissionOpen = true">Submit your results <span aria-hidden="true">↗</span></button></div>
@@ -352,13 +391,15 @@ onMounted(loadLeaderboards)
 }
 
 .section-intro {
-  font-size: 15px;
-  margin-bottom: 20px;
-  line-height: 1.6;
+  font-size: 14px;
+  color: #536179;
+  margin-bottom: 18px;
+  line-height: 1.7;
 }
 
 .section-body {
-  font-size: 15px;
+  font-size: 14px;
+  color: #536179;
   line-height: 1.7;
   margin-bottom: 12px;
 }
@@ -445,13 +486,19 @@ onMounted(loadLeaderboards)
 }
 
 .mode-card-title {
-  font-size: 16px;
+  font-size: 15px;
+  font-weight: 650;
+  color: #2d4265;
+  line-height: 1.3;
+  gap: 9px;
   margin-bottom: 10px;
 }
 
 .mode-card-desc {
-  font-size: 14px;
-  margin-bottom: 14px;
+  font-size: 13px;
+  color: #64738a;
+  line-height: 1.65;
+  margin-bottom: 0;
 }
 
 .news-list {
@@ -459,22 +506,22 @@ onMounted(loadLeaderboards)
 }
 
 .publication-news {
-  padding: 16px 18px;
-  border: 1px solid #dce5f1;
-  border-radius: 8px;
+  padding: 18px 20px;
+  border: 1px solid #e0e7f2;
+  border-radius: 10px;
   background: #fff;
 }
 
 .news-category {
   display: inline-block;
   padding: 3px 8px;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   border-radius: 4px;
   background: #e5edfc;
   color: #31599b;
   font-size: 9px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  font-weight: 650;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
@@ -517,15 +564,53 @@ onMounted(loadLeaderboards)
 
 .benchmark-item {
   background: var(--color-bg-card);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border: 1px solid #e0e7f2;
+  border-radius: 10px;
   padding: 16px;
 }
 
 .benchmark-title {
   font-size: 15px;
-  font-weight: 600;
-  margin-bottom: 8px;
+  font-weight: 650;
+  color: #2d4265;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.link-icon {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.card-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
+  background: #edf3ff;
+  color: #5176b7;
+  flex-shrink: 0;
+}
+
+.card-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .benchmark-desc {
@@ -535,10 +620,12 @@ onMounted(loadLeaderboards)
 }
 
 .benchmark-desc code {
-  background: var(--color-bg-code);
+  background: #eef2f8;
+  color: #3a5580;
   padding: 2px 6px;
-  border-radius: 3px;
+  border-radius: 4px;
   font-size: 12px;
+  overflow-wrap: break-word;
 }
 
 .citation-section {
@@ -550,9 +637,44 @@ onMounted(loadLeaderboards)
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 8px;
-  color: var(--color-text-secondary);
-  font-size: 13px;
+  margin: 16px 0 8px;
+}
+
+.citation-label {
+  font-size: 9px;
+  font-weight: 650;
+  letter-spacing: .9px;
+  color: #7d8da5;
+}
+
+.copy-bibtex {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #d7e2f3;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 500;
+  color: #3565b5;
+  background: #fff;
+  cursor: pointer;
+}
+
+.copy-bibtex svg {
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.copy-bibtex:hover {
+  border-color: #81a5e0;
+  background: #f9fbff;
 }
 
 .citation-block {
@@ -560,10 +682,16 @@ onMounted(loadLeaderboards)
   line-height: 1.7;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+  background: #f4f7fc;
+  border: 1px solid #e1e8f3;
+  border-radius: 9px;
+  color: #3a4e6c;
 }
 
 .citation-block code {
   padding: 0;
+  background: transparent;
+  color: inherit;
 }
 
 .leaderboard-section {
@@ -600,14 +728,14 @@ onMounted(loadLeaderboards)
 .text-button { border: 0; background: transparent; color: #3166c3; font: inherit; font-size: 12px; cursor: pointer; padding: 0; }
 .text-button:hover { text-decoration: underline; }
 .text-button:disabled { color: #9ca8bc; cursor: default; }
-.update-news { border: 1px solid #dce6f7; border-radius: 10px; background: #f5f8fe; padding: 20px; margin-bottom: 16px; }
-.news-update-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
-.release-badge { font-size: 10px; font-weight: 700; letter-spacing: .8px; color: #3361ab; }
-.news-update-meta time { font-size: 10px; color: #8291aa; }
-.update-news .news-title { font-size: 20px; font-weight: 650; letter-spacing: -.4px; line-height: 1.4; }
-.update-news .news-paper { color: #75839b; font-size: 12px; margin-bottom: 14px; }
+.update-news { border: 1px solid #dce6f7; border-radius: 10px; background: #f5f8fe; padding: 18px 20px; margin-bottom: 16px; }
+.news-update-meta { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.release-badge { display: inline-block; padding: 3px 8px; border-radius: 4px; background: #e5edfc; font-size: 9px; font-weight: 650; letter-spacing: 0.06em; color: #31599b; }
+.news-update-meta time { font-size: 11px; color: #8291aa; }
+.update-news .news-title { font-size: 18px; font-weight: 650; letter-spacing: -.3px; line-height: 1.4; }
+.update-news .news-paper { color: #5f6f87; font-size: 13px; margin-bottom: 14px; }
 .publication-news .news-title { font-size: 16px; }
-.publication-news .news-paper { font-size: 12px; margin-bottom: 12px; }
+.publication-news .news-paper { font-size: 13px; color: #5f6f87; margin-bottom: 12px; }
 .leaderboard-heading-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .leaderboard-heading-row h2 { font-size: 28px; letter-spacing: -.7px; margin: 4px 0 0; font-weight: 700; }
 .version-status { font-size: 10px; font-weight: 600; display: flex; align-items: center; gap: 6px; color: #248162; padding: 5px 9px; border: 1px solid #d9eee4; border-radius: 20px; white-space: nowrap; background: #f7fcf9; }
@@ -638,7 +766,7 @@ onMounted(loadLeaderboards)
 .results-meta :deep(.ant-checkbox-wrapper) { font-size: 10px; color: #7687a1; }
 .results-meta :deep(.ant-checkbox-inner) { width: 13px; height: 13px; border-radius: 3px; }
 .archive-caption { color: #a18b63; font-size: 10px; }
-.lb-note { margin-top: 20px; padding: 16px; background: #f8fafd; border-radius: 8px; color: #7d8ca3; font-size: 11px; line-height: 1.7; }
+.lb-note { margin-top: 20px; padding: 16px; background: #f8fafd; border: 1px solid #e4ebf5; border-radius: 9px; color: #6f7f98; font-size: 11px; line-height: 1.7; }
 .note-label { font-size: 9px; font-weight: 650; letter-spacing: .9px; color: #677c9a; }
 .lb-note p { margin-top: 6px; }
 .coverage-note { color: #8994a6; }
@@ -664,7 +792,7 @@ button:focus-visible, select:focus-visible { outline: 2px solid #729cf0; outline
   .version-control { max-width: none; flex-basis: 100%; }
   .history-button { height: 32px; padding: 5px 9px; }
   .results-toolbar { flex-wrap: wrap; }
-  .search-input { max-width: none; }
+  .search-input { max-width: none; width: 100%; }
   .results-meta { flex-wrap: wrap; gap: 8px; }
   .hero-links { gap: 8px; }
 }

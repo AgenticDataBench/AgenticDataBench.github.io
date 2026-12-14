@@ -1,18 +1,37 @@
 {
-  "defaultVersion": "v1.1",
+  "defaultVersion": "v1.2",
   "versions": [
     {
-      "id": "v1.1",
-      "label": "Updated evaluator",
-      "date": "2026-10-12",
+      "id": "v1.2",
+      "label": "Dec 2026",
+      "date": "2026-12-13",
       "dataFile": "leaderboard.json",
+      "title": "Benchmark & evaluator update",
+      "summary": "Refined evaluation rules, ground-truth references, and task specifications across the benchmark.",
+      "changes": [
+        "Table & JSON scoring: added record-level alignment, completeness and ordering checks, and support for alternative valid answers.",
+        "Chart evaluation: added absolute-value comparison, row-level data matching, and visual grouping checks.",
+        "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
+        "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
+      ],
+      "notice": "Only results evaluated under the v1.2 benchmark and evaluator are ranked here.",
+      "taskCounts": {
+        "test": 98,
+        "dev": 246
+      }
+    },
+    {
+      "id": "v1.1",
+      "label": "Oct 2026",
+      "date": "2026-10-12",
+      "dataFile": "leaderboards/v1.1.json",
       "title": "Table evaluation update",
       "summary": "Improved handling of numeric tolerance and missing values in table scoring.",
       "changes": [
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "Only results scored with the v1.1 evaluator are ranked here.",
+      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -20,7 +39,7 @@
     },
     {
       "id": "v1.0",
-      "label": "Original evaluator",
+      "label": "Jul 2026",
       "date": "2026-07-02",
       "dataFile": "leaderboards/v1.0.json",
       "title": "AgenticDataBench v1.0",
@@ -30,7 +49,7 @@
         "Provides 433 fine-grained ground-truth skill labels.",
         "Supports DevSet and private TestSet evaluation."
       ],
-      "notice": "You are viewing historical scores from the original evaluator. Select v1.1 for the latest evaluated results. Scores across evaluator versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the original evaluator. Select v1.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
