@@ -290,10 +290,15 @@ async function viewHistoryVersion(version: string) {
   }
 }
 const citation = `@article{sun2026agenticdatabench,
-  title         = {AgenticDataBench: A Comprehensive Benchmark for Data Agents},
-  author        = {Zhaoyan Sun and Shan Zhong and Daizhou Wen and Jiaxing Han and Guoliang Li and Ying Yan and Peng Zhang and Yu Su and Xiang Qi and Baolin Sun and Chengyuan Yang and Tao Fang and Huaiyu Ruan},
-  year          = {2026},
-  journal       = {VLDB}
+  title   = {AgenticDataBench: A Comprehensive Benchmark for Data Agents},
+  author  = {Zhaoyan Sun and Shan Zhong and Daizhou Wen and Jiaxing Han and Guoliang Li and Ying Yan and Peng Zhang and Yu Su and Xiang Qi and Baolin Sun and Chengyuan Yang and Tao Fang and Huaiyu Ruan},
+  journal = {Proceedings of the VLDB Endowment},
+  volume  = {20},
+  number  = {2},
+  pages   = {452--465},
+  year    = {2026},
+  doi     = {10.14778/3849423.3849452},
+  url     = {https://www.vldb.org/pvldb/vol20/p452-li.pdf}
 }`
 
 async function copyCitation() {
