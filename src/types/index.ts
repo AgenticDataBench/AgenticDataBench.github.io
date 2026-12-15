@@ -17,6 +17,7 @@ export interface LeaderboardVersion {
   label: string
   date: string
   dataFile: string
+  releaseUrl?: string
   title: string
   summary: string
   changes: string[]

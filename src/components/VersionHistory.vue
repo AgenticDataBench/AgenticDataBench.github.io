@@ -6,7 +6,10 @@
       <h3>{{ version.title }}</h3>
       <p>{{ version.summary }}</p>
       <ul><li v-for="change in version.changes" :key="change">{{ change }}</li></ul>
-      <div class="release-bottom"><button type="button" @click="$emit('select', version.id)">View {{ version.id }} <span aria-hidden="true">→</span></button></div>
+      <div class="release-bottom">
+        <a v-if="version.releaseUrl" :href="version.releaseUrl" target="_blank" rel="noopener noreferrer" class="release-link">GitHub Release <span aria-hidden="true">↗</span></a>
+        <button type="button" @click="$emit('select', version.id)">View {{ version.id }} <span aria-hidden="true">→</span></button>
+      </div>
     </article>
   </a-modal>
 </template>
@@ -32,6 +35,8 @@ h3 { font-size: 17px; margin-bottom: 7px; }
 p, li { color: #66738a; font-size: 13px; line-height: 1.7; }
 ul { padding-left: 18px; margin: 12px 0 16px; }
 li { margin-bottom: 6px; }
-.release-bottom { display: flex; align-items: center; justify-content: flex-end; font-size: 11px; }
-button { border: 0; background: transparent; color: #3267ce; font: inherit; font-size: 12px; cursor: pointer; padding: 4px 0; }
+.release-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 11px; }
+.release-link { color: #5b6e8c; font-size: 12px; text-decoration: none; padding: 4px 0; }
+.release-link:hover { color: #3267ce; text-decoration: underline; }
+button { margin-left: auto; border: 0; background: transparent; color: #3267ce; font: inherit; font-size: 12px; cursor: pointer; padding: 4px 0; }
 </style>

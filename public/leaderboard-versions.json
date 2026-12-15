@@ -6,6 +6,7 @@
       "label": "Dec 2026",
       "date": "2026-12-13",
       "dataFile": "leaderboard.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.0",
       "title": "Benchmark & evaluator update",
       "summary": "Refined evaluation rules, ground-truth references, and task specifications across the benchmark.",
       "changes": [
@@ -25,6 +26,7 @@
       "label": "Oct 2026",
       "date": "2026-10-12",
       "dataFile": "leaderboards/v1.1.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.1.0",
       "title": "Table evaluation update",
       "summary": "Improved handling of numeric tolerance and missing values in table scoring.",
       "changes": [
@@ -42,6 +44,7 @@
       "label": "Jul 2026",
       "date": "2026-07-02",
       "dataFile": "leaderboards/v1.0.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.0.0",
       "title": "AgenticDataBench v1.0",
       "summary": "A benchmark for evaluating data agents on realistic, diverse data science tasks.",
       "changes": [

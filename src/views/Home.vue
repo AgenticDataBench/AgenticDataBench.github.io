@@ -207,6 +207,7 @@
             <p>{{ isCurrent ? selectedVersion.summary : `This snapshot uses the ${selectedVersion.id} release.` }}
               <button v-if="isCurrent" type="button" class="text-button" @click="historyOpen = true">What changed?</button>
               <button v-else type="button" class="text-button" @click="selectVersion(manifest!.defaultVersion)">View latest →</button>
+              <a v-if="selectedVersion.releaseUrl" :href="selectedVersion.releaseUrl" target="_blank" rel="noopener noreferrer" class="text-button">GitHub Release ↗</a>
             </p>
           </div>
         </div>
@@ -730,7 +731,7 @@ onMounted(loadLeaderboards)
 .hero-link { padding: 7px 12px; background: #f2f5fa; color: #4c617f; font-size: 12px; border: 1px solid #e2e8f2; }
 .hero-link:hover { background: #e9eff9; color: #2e62bb; }
 .section-heading-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
-.text-button { border: 0; background: transparent; color: #3166c3; font: inherit; font-size: 12px; cursor: pointer; padding: 0; }
+.text-button { border: 0; background: transparent; color: #3166c3; font: inherit; font-size: 12px; cursor: pointer; padding: 0; text-decoration: none; }
 .text-button:hover { text-decoration: underline; }
 .text-button:disabled { color: #9ca8bc; cursor: default; }
 .update-news { border: 1px solid #dce6f7; border-radius: 10px; background: #f5f8fe; padding: 18px 20px; margin-bottom: 16px; }
