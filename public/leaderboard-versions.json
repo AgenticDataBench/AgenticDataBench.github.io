@@ -1,11 +1,30 @@
 {
-  "defaultVersion": "v1.2",
+  "defaultVersion": "v1.2.1",
   "versions": [
+    {
+      "id": "v1.2.1",
+      "label": "Dec 2026",
+      "date": "2026-12-16",
+      "dataFile": "leaderboard.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.1",
+      "title": "Evaluator bug-fix release",
+      "summary": "Fixed handling of non-finite numeric values (NaN and Infinity) across table, JSON, and model metrics and isolated per-check evaluation errors.",
+      "changes": [
+        "Table scoring: restricted numeric tolerance matching to finite numbers so infinite cells only match the same infinity, and guarded column-mode hashing against OverflowError on infinite or extreme floats.",
+        "Normalized JSON & model scoring: rejected NaN and infinite values in compare_json_normalized, compare_model, and SMAPE instead of clipping them to full marks.",
+        "Evaluator robustness: isolated per-check exceptions so a single failing check does not skip remaining checks, and sanitized non-finite check scores."
+      ],
+      "notice": "Only results evaluated under the v1.2.1 benchmark and evaluator are ranked here.",
+      "taskCounts": {
+        "test": 98,
+        "dev": 246
+      }
+    },
     {
       "id": "v1.2",
       "label": "Dec 2026",
       "date": "2026-12-13",
-      "dataFile": "leaderboard.json",
+      "dataFile": "leaderboards/v1.2.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.0",
       "title": "Benchmark & evaluator update",
       "summary": "Refined evaluation rules, ground-truth references, and task specifications across the benchmark.",
@@ -15,7 +34,7 @@
         "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
         "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
       ],
-      "notice": "Only results evaluated under the v1.2 benchmark and evaluator are ranked here.",
+      "notice": "You are viewing historical scores from the v1.2 evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -33,7 +52,7 @@
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -52,7 +71,7 @@
         "Provides 433 fine-grained ground-truth skill labels.",
         "Supports DevSet and private TestSet evaluation."
       ],
-      "notice": "You are viewing historical scores from the original evaluator. Select v1.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
