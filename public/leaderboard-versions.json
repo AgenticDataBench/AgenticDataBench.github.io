@@ -1,11 +1,30 @@
 {
-  "defaultVersion": "v1.2.1",
+  "defaultVersion": "v1.2.2",
   "versions": [
+    {
+      "id": "v1.2.2",
+      "label": "Dec 2026",
+      "date": "2026-12-21",
+      "dataFile": "leaderboard.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.2",
+      "title": "DevSet output specification patch",
+      "summary": "Clarified missing or mismatched output file names and schemas in 12 DevSet task prompts, with no changes to evaluator code, ground-truth references, or the private TestSet.",
+      "changes": [
+        "DevSet output file names: added explicit output file names (output.csv, and output.db with table unified_patient_data for healthcare_12) to 11 task prompts that previously omitted them.",
+        "Task specification fix (loan_risk_1): aligned the prompt with its four score columns, two output CSV files (output_1.csv and output_2.csv), 5-column schema including monitor_col, and NaN retention for single-class groups.",
+        "Re-evaluation scope: re-evaluated all 14 leaderboard entries on the 12 updated DevSet tasks; TestSet (98 tasks) and the remaining 234 DevSet tasks are unchanged from v1.2.1."
+      ],
+      "notice": "Only results evaluated under the v1.2.2 benchmark and evaluator are ranked here.",
+      "taskCounts": {
+        "test": 98,
+        "dev": 246
+      }
+    },
     {
       "id": "v1.2.1",
       "label": "Dec 2026",
       "date": "2026-12-16",
-      "dataFile": "leaderboard.json",
+      "dataFile": "leaderboards/v1.2.1.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.1",
       "title": "Evaluator bug-fix release",
       "summary": "Fixed handling of non-finite numeric values (NaN and Infinity) across table, JSON, and model metrics and isolated per-check evaluation errors.",
@@ -14,7 +33,7 @@
         "Normalized JSON & model scoring: rejected NaN and infinite values in compare_json_normalized, compare_model, and SMAPE instead of clipping them to full marks.",
         "Evaluator robustness: isolated per-check exceptions so a single failing check does not skip remaining checks, and sanitized non-finite check scores."
       ],
-      "notice": "Only results evaluated under the v1.2.1 benchmark and evaluator are ranked here.",
+      "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -34,7 +53,7 @@
         "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
         "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
       ],
-      "notice": "You are viewing historical scores from the v1.2 evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -52,7 +71,7 @@
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -71,7 +90,7 @@
         "Provides 433 fine-grained ground-truth skill labels.",
         "Supports DevSet and private TestSet evaluation."
       ],
-      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.1 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
