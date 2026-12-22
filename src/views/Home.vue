@@ -261,9 +261,10 @@ const showChanges = ref(false)
 const historyOpen = ref(false)
 const submissionOpen = ref(false)
 const selectedVersionId = computed(() => {
-  const requested = route.query.version
-  return manifest.value?.versions.some(version => version.id === requested)
-    ? String(requested) : manifest.value?.defaultVersion ?? ''
+  const requested = typeof route.query.version === 'string' ? route.query.version : ''
+  const versions = manifest.value?.versions ?? []
+  const matched = versions.find(version => version.id === requested || version.id === `${requested}.0`)
+  return matched ? matched.id : manifest.value?.defaultVersion ?? ''
 })
 const selectedVersion = computed(() => manifest.value?.versions.find(version => version.id === selectedVersionId.value))
 const latestVersion = computed(() => manifest.value?.versions.find(version => version.id === manifest.value?.defaultVersion))

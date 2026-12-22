@@ -40,10 +40,10 @@
       }
     },
     {
-      "id": "v1.2",
+      "id": "v1.2.0",
       "label": "Dec 2026",
       "date": "2026-12-13",
-      "dataFile": "leaderboards/v1.2.json",
+      "dataFile": "leaderboards/v1.2.0.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.0",
       "title": "Benchmark & evaluator update",
       "summary": "Refined evaluation rules, ground-truth references, and task specifications across the benchmark.",
@@ -53,17 +53,17 @@
         "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
         "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
       ],
-      "notice": "You are viewing historical scores from the v1.2 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.0 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
       }
     },
     {
-      "id": "v1.1",
+      "id": "v1.1.0",
       "label": "Oct 2026",
       "date": "2026-10-12",
-      "dataFile": "leaderboards/v1.1.json",
+      "dataFile": "leaderboards/v1.1.0.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.1.0",
       "title": "Table evaluation update",
       "summary": "Improved handling of numeric tolerance and missing values in table scoring.",
@@ -71,19 +71,19 @@
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "You are viewing historical scores from the v1.1 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.1.0 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
       }
     },
     {
-      "id": "v1.0",
+      "id": "v1.0.0",
       "label": "Jul 2026",
       "date": "2026-07-02",
-      "dataFile": "leaderboards/v1.0.json",
+      "dataFile": "leaderboards/v1.0.0.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.0.0",
-      "title": "AgenticDataBench v1.0",
+      "title": "AgenticDataBench v1.0.0",
       "summary": "A benchmark for evaluating data agents on realistic, diverse data science tasks.",
       "changes": [
         "Covers 344 tasks across 15 domains, built on 97 real-world datasets.",
