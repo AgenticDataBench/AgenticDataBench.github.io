@@ -1,11 +1,31 @@
 {
-  "defaultVersion": "v1.2.2",
+  "defaultVersion": "v1.2.3",
   "versions": [
+    {
+      "id": "v1.2.3",
+      "label": "Dec 2026",
+      "date": "2026-12-23",
+      "dataFile": "leaderboard.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.3",
+      "title": "Evaluator hardening & DevSet reference refinement",
+      "summary": "Hardened CSV and chart evaluation against padding and blank-image bypasses, fixed missing-result averaging, and refined multi-scope evaluation rules on financial_52, financial_71, and transportation_28.",
+      "changes": [
+        "CSV & chart evaluator hardening (#7): enforced key-alignment invariants and default exact row counts for unkeyed CSV checks, removed silent 10,000-row truncation, added pre-fallback PNG content validation and safe .npy loading, and aligned composite key_columns on 4 DevSet tasks plus real_estate_19 output specification.",
+        "Missing-result reporting (#5): reported tasks missing result.json and averaged scores over all requested tasks rather than only found tasks.",
+        "DevSet reference & eval fixes (#8): added valid all-holdings gold references with exact_row_count=True for financial_52 and financial_71, and removed the unspecifiable output.csv check from transportation_28 without changing task prompts.",
+        "Re-evaluation scope: re-evaluated all 14 leaderboard entries across all 344 tasks (246 DevSet + 98 TestSet; 4,816 evaluations, 0 runtime failures)."
+      ],
+      "notice": "Only results evaluated under the v1.2.3 benchmark and evaluator are ranked here.",
+      "taskCounts": {
+        "test": 98,
+        "dev": 246
+      }
+    },
     {
       "id": "v1.2.2",
       "label": "Dec 2026",
       "date": "2026-12-21",
-      "dataFile": "leaderboard.json",
+      "dataFile": "leaderboards/v1.2.2.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.2",
       "title": "DevSet output specification patch",
       "summary": "Clarified missing or mismatched output file names and schemas in 12 DevSet task prompts, with no changes to evaluator code, ground-truth references, or the private TestSet.",
@@ -14,7 +34,7 @@
         "Task specification fix (loan_risk_1): aligned the prompt with its four score columns, two output CSV files (output_1.csv and output_2.csv), 5-column schema including monitor_col, and NaN retention for single-class groups.",
         "Re-evaluation scope: re-evaluated all 14 leaderboard entries on the 12 updated DevSet tasks; TestSet (98 tasks) and the remaining 234 DevSet tasks are unchanged from v1.2.1."
       ],
-      "notice": "Only results evaluated under the v1.2.2 benchmark and evaluator are ranked here.",
+      "notice": "You are viewing historical scores from the v1.2.2 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -33,7 +53,7 @@
         "Normalized JSON & model scoring: rejected NaN and infinite values in compare_json_normalized, compare_model, and SMAPE instead of clipping them to full marks.",
         "Evaluator robustness: isolated per-check exceptions so a single failing check does not skip remaining checks, and sanitized non-finite check scores."
       ],
-      "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -53,7 +73,7 @@
         "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
         "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
       ],
-      "notice": "You are viewing historical scores from the v1.2.0 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.0 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -71,7 +91,7 @@
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "You are viewing historical scores from the v1.1.0 evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.1.0 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -90,7 +110,7 @@
         "Provides 433 fine-grained ground-truth skill labels.",
         "Supports DevSet and private TestSet evaluation."
       ],
-      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.2 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246

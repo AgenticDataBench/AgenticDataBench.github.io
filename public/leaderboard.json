@@ -7,30 +7,8 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "320B",
     "date": "Sep 28, 2026",
-    "dev": 50.79918645166348,
-    "test": 48.20997144219095
-  },
-  {
-    "agent": "DA-Agent",
-    "agentAffiliation": "CAS",
-    "model": "Claude Sonnet 4.6",
-    "modelAffiliation": "Anthropic",
-    "code": "https://github.com/yiyihum/da-code",
-    "size": "UNK",
-    "date": "Jul 02, 2026",
-    "dev": 48.35459348588585,
-    "test": 48.060975028545066
-  },
-  {
-    "agent": "Codex",
-    "agentAffiliation": "OpenAI",
-    "model": "Kimi-K2.5",
-    "modelAffiliation": "Kimi",
-    "code": "https://github.com/openai/codex",
-    "size": "1T",
-    "date": "Jul 02, 2026",
-    "dev": 48.693178627072314,
-    "test": 47.4997225996759
+    "dev": 49.98859798863599,
+    "test": 45.71140708138168
   },
   {
     "agent": "AiWork",
@@ -40,8 +18,30 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "1T",
     "date": "Sep 7, 2026",
-    "dev": 46.501686812970135,
-    "test": 46.65303168240054
+    "dev": 46.29456331316369,
+    "test": 45.04125060633375
+  },
+  {
+    "agent": "DA-Agent",
+    "agentAffiliation": "CAS",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/yiyihum/da-code",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.29913471701245,
+    "test": 44.79103068717215
+  },
+  {
+    "agent": "Codex",
+    "agentAffiliation": "OpenAI",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://github.com/openai/codex",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 48.47852727420957,
+    "test": 44.481015116682705
   },
   {
     "agent": "Smolagents",
@@ -51,8 +51,8 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 48.383207913992635,
-    "test": 45.770094802567925
+    "dev": 48.26924159575802,
+    "test": 44.370898760514734
   },
   {
     "agent": "Smolagents",
@@ -62,8 +62,30 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 48.53141644575287,
-    "test": 45.31351253063846
+    "dev": 47.93424261687173,
+    "test": 43.110358541770175
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "#",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.93672800564363,
+    "test": 42.905567516737555
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "#",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 40.21621566238811,
+    "test": 42.26365783448155
   },
   {
     "agent": "DA-Agent",
@@ -73,30 +95,8 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 44.52597891164202,
-    "test": 45.11484536362379
-  },
-  {
-    "agent": "Claude Code",
-    "agentAffiliation": "Anthropic",
-    "model": "Claude Sonnet 4.6",
-    "modelAffiliation": "Anthropic",
-    "code": "#",
-    "size": "UNK",
-    "date": "Jul 02, 2026",
-    "dev": 48.76231840440476,
-    "test": 44.96074023517558
-  },
-  {
-    "agent": "Claude Code",
-    "agentAffiliation": "Anthropic",
-    "model": "Qwen3.5-397B-A17B",
-    "modelAffiliation": "Tongyi Lab, Alibaba Group",
-    "code": "#",
-    "size": "397B",
-    "date": "Jul 02, 2026",
-    "dev": 41.450165204264486,
-    "test": 43.23547513282946
+    "dev": 44.08906769729178,
+    "test": 42.09006402251591
   },
   {
     "agent": "Claude Code",
@@ -106,8 +106,8 @@
     "code": "#",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 45.32745867571563,
-    "test": 42.435704202082015
+    "dev": 44.994324292784505,
+    "test": 39.835908872694844
   },
   {
     "agent": "Smolagents",
@@ -117,8 +117,8 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 44.11964711486421,
-    "test": 41.52052196760848
+    "dev": 44.04705710324981,
+    "test": 39.58664235515742
   },
   {
     "agent": "Codex",
@@ -128,8 +128,8 @@
     "code": "https://github.com/openai/codex",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 38.99212060745333,
-    "test": 40.04434344756283
+    "dev": 38.01651085135577,
+    "test": 38.04990931027154
   },
   {
     "agent": "DA-Agent",
@@ -139,8 +139,8 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 45.814327546551546,
-    "test": 39.22504568870921
+    "dev": 45.4883715092134,
+    "test": 37.11686475399766
   },
   {
     "agent": "Codex",
@@ -150,7 +150,7 @@
     "code": "https://github.com/openai/codex",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 33.188726510626815,
-    "test": 31.58912105846823
+    "dev": 32.94143653772708,
+    "test": 29.618982353635655
   }
 ]
