@@ -66,7 +66,7 @@
           <li v-if="latestVersion" class="update-news">
             <div class="news-update-meta"><span class="release-badge">{{ latestVersion.id }} RELEASE</span><time :datetime="latestVersion.date">{{ formatReleaseDate(latestVersion.date) }}</time></div>
             <h3 class="news-title">{{ latestVersion.title }}</h3>
-            <p class="news-paper">{{ latestVersion.summary }} Browse the latest scores or revisit archived releases.</p>
+            <p class="news-paper">{{ latestVersion.summary }}</p>
             <button type="button" class="text-button" @click="historyOpen = true">See what changed <span aria-hidden="true">→</span></button>
           </li>
           <li class="publication-news">
