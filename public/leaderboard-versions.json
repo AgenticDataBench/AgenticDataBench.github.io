@@ -7,13 +7,13 @@
       "date": "2026-12-23",
       "dataFile": "leaderboard.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.3",
-      "title": "Evaluator hardening & DevSet reference refinement",
-      "summary": "Hardened CSV and chart evaluation against padding and blank-image bypasses, fixed missing-result averaging, and refined multi-scope evaluation rules on financial_52, financial_71, and transportation_28.",
+      "title": "Evaluator hardening & reference update",
+      "summary": "Hardened table and chart evaluation against gaming bypasses and refined DevSet evaluation rules.",
       "changes": [
-        "CSV & chart evaluator hardening (#7): enforced key-alignment invariants and default exact row counts for unkeyed CSV checks, removed silent 10,000-row truncation, added pre-fallback PNG content validation and safe .npy loading, and aligned composite key_columns on 4 DevSet tasks plus real_estate_19 output specification.",
-        "Missing-result reporting (#5): reported tasks missing result.json and averaged scores over all requested tasks rather than only found tasks.",
-        "DevSet reference & eval fixes (#8): added valid all-holdings gold references with exact_row_count=True for financial_52 and financial_71, and removed the unspecifiable output.csv check from transportation_28 without changing task prompts.",
-        "Re-evaluation scope: re-evaluated all 14 leaderboard entries across all 344 tasks (246 DevSet + 98 TestSet; 4,816 evaluations, 0 runtime failures)."
+        "Table evaluation: enforced key alignment and exact row counts by default for unkeyed tables, and removed row-count truncation.",
+        "Chart evaluation: required valid non-blank chart images before data fallback and hardened array loading.",
+        "Evaluator reporting: reported missing task outputs and averaged scores across all requested tasks.",
+        "DevSet references: added multi-scope ground-truth references and tightened evaluation rules on ambiguous tasks."
       ],
       "notice": "Only results evaluated under the v1.2.3 benchmark and evaluator are ranked here.",
       "taskCounts": {
@@ -27,12 +27,11 @@
       "date": "2026-12-21",
       "dataFile": "leaderboards/v1.2.2.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.2",
-      "title": "DevSet output specification patch",
-      "summary": "Clarified missing or mismatched output file names and schemas in 12 DevSet task prompts, with no changes to evaluator code, ground-truth references, or the private TestSet.",
+      "title": "DevSet output specification update",
+      "summary": "Clarified missing output file names and schemas in 12 DevSet task prompts.",
       "changes": [
-        "DevSet output file names: added explicit output file names (output.csv, and output.db with table unified_patient_data for healthcare_12) to 11 task prompts that previously omitted them.",
-        "Task specification fix (loan_risk_1): aligned the prompt with its four score columns, two output CSV files (output_1.csv and output_2.csv), 5-column schema including monitor_col, and NaN retention for single-class groups.",
-        "Re-evaluation scope: re-evaluated all 14 leaderboard entries on the 12 updated DevSet tasks; TestSet (98 tasks) and the remaining 234 DevSet tasks are unchanged from v1.2.1."
+        "Added explicit output file and table names to DevSet prompts that previously omitted them.",
+        "Aligned output schema specifications with ground-truth references and re-evaluated affected DevSet tasks."
       ],
       "notice": "You are viewing historical scores from the v1.2.2 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
@@ -47,11 +46,10 @@
       "dataFile": "leaderboards/v1.2.1.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.1",
       "title": "Evaluator bug-fix release",
-      "summary": "Fixed handling of non-finite numeric values (NaN and Infinity) across table, JSON, and model metrics and isolated per-check evaluation errors.",
+      "summary": "Fixed handling of non-finite numeric values and isolated per-check evaluation errors.",
       "changes": [
-        "Table scoring: restricted numeric tolerance matching to finite numbers so infinite cells only match the same infinity, and guarded column-mode hashing against OverflowError on infinite or extreme floats.",
-        "Normalized JSON & model scoring: rejected NaN and infinite values in compare_json_normalized, compare_model, and SMAPE instead of clipping them to full marks.",
-        "Evaluator robustness: isolated per-check exceptions so a single failing check does not skip remaining checks, and sanitized non-finite check scores."
+        "Restricted numeric tolerance matching to finite values across table, JSON, and model metrics.",
+        "Isolated per-check exceptions so a single failing check does not skip remaining checks."
       ],
       "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
