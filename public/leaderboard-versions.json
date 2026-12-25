@@ -1,11 +1,31 @@
 {
-  "defaultVersion": "v1.2.3",
+  "defaultVersion": "v1.2.4",
   "versions": [
+    {
+      "id": "v1.2.4",
+      "label": "Dec 2026",
+      "date": "2026-12-25",
+      "dataFile": "leaderboard.json",
+      "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.4",
+      "title": "Evaluator alignment & DevSet rule update",
+      "summary": "Hardened model, table, and JSON matching rules and tightened label and field checks on DevSet tasks.",
+      "changes": [
+        "Model evaluation: enforced one-to-one key pairing for duplicate keys while allowing a single output row to match repeated uniform gold rows.",
+        "Table evaluation: prevented content-based column matching on wide outputs against short tables.",
+        "JSON evaluation: matched keys by normalized name and similarity rather than file order, and disallowed empty-name containment matches.",
+        "DevSet evaluation rules: enforced row-label and label/confidence checks and expanded JSON field coverage on affected tasks."
+      ],
+      "notice": "Only results evaluated under the v1.2.4 benchmark and evaluator are ranked here.",
+      "taskCounts": {
+        "test": 98,
+        "dev": 246
+      }
+    },
     {
       "id": "v1.2.3",
       "label": "Dec 2026",
       "date": "2026-12-23",
-      "dataFile": "leaderboard.json",
+      "dataFile": "leaderboards/v1.2.3.json",
       "releaseUrl": "https://github.com/AgenticDataBench/AgenticDataBench/releases/tag/v1.2.3",
       "title": "Evaluator hardening & reference update",
       "summary": "Hardened table and chart evaluation against gaming bypasses and refined DevSet evaluation rules.",
@@ -15,7 +35,7 @@
         "Evaluator reporting: reported missing task outputs and averaged scores across all requested tasks.",
         "DevSet references: added multi-scope ground-truth references and tightened evaluation rules on ambiguous tasks."
       ],
-      "notice": "Only results evaluated under the v1.2.3 benchmark and evaluator are ranked here.",
+      "notice": "You are viewing historical scores from the v1.2.3 evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -33,7 +53,7 @@
         "Added explicit output file and table names to DevSet prompts that previously omitted them.",
         "Aligned output schema specifications with ground-truth references and re-evaluated affected DevSet tasks."
       ],
-      "notice": "You are viewing historical scores from the v1.2.2 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.2 evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -51,7 +71,7 @@
         "Restricted numeric tolerance matching to finite values across table, JSON, and model metrics.",
         "Isolated per-check exceptions so a single failing check does not skip remaining checks."
       ],
-      "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.1 evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -71,7 +91,7 @@
         "Model evaluation: added direct metric computation from per-row predictions and expanded metric support.",
         "References & tasks: updated ground-truth references and clarified task specifications and deliverables."
       ],
-      "notice": "You are viewing historical scores from the v1.2.0 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.2.0 evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -89,7 +109,7 @@
         "Improved numeric tolerance matching for CSV and SQLite tables when row order is ignored.",
         "Fixed comparisons that incorrectly matched a numeric value with a missing value (NaN) on the other side."
       ],
-      "notice": "You are viewing historical scores from the v1.1.0 evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the v1.1.0 evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246
@@ -108,7 +128,7 @@
         "Provides 433 fine-grained ground-truth skill labels.",
         "Supports DevSet and private TestSet evaluation."
       ],
-      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.3 for the latest evaluated results. Scores across versions are not directly interchangeable.",
+      "notice": "You are viewing historical scores from the original evaluator. Select v1.2.4 for the latest evaluated results. Scores across versions are not directly interchangeable.",
       "taskCounts": {
         "test": 98,
         "dev": 246

@@ -1,0 +1,156 @@
+[
+  {
+    "agent": "AiWork",
+    "agentAffiliation": "Ant Digital Technologies",
+    "model": "GLM-5.3-Flash",
+    "modelAffiliation": "Zhipu AI",
+    "code": "https://aiwork.dtagi.cn/home",
+    "size": "320B",
+    "date": "Sep 28, 2026",
+    "dev": 49.98859798863599,
+    "test": 45.71140708138168
+  },
+  {
+    "agent": "AiWork",
+    "agentAffiliation": "Ant Digital Technologies",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://aiwork.dtagi.cn/home",
+    "size": "1T",
+    "date": "Sep 7, 2026",
+    "dev": 46.29456331316369,
+    "test": 45.04125060633375
+  },
+  {
+    "agent": "DA-Agent",
+    "agentAffiliation": "CAS",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/yiyihum/da-code",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.29913471701245,
+    "test": 44.79103068717215
+  },
+  {
+    "agent": "Codex",
+    "agentAffiliation": "OpenAI",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://github.com/openai/codex",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 48.47852727420957,
+    "test": 44.481015116682705
+  },
+  {
+    "agent": "Smolagents",
+    "agentAffiliation": "Huggingface",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "https://github.com/huggingface/smolagents",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 48.26924159575802,
+    "test": 44.370898760514734
+  },
+  {
+    "agent": "Smolagents",
+    "agentAffiliation": "Huggingface",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/huggingface/smolagents",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.93424261687173,
+    "test": 43.110358541770175
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "#",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 47.93672800564363,
+    "test": 42.905567516737555
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "#",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 40.21621566238811,
+    "test": 42.26365783448155
+  },
+  {
+    "agent": "DA-Agent",
+    "agentAffiliation": "CAS",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "https://github.com/yiyihum/da-code",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 44.08906769729178,
+    "test": 42.09006402251591
+  },
+  {
+    "agent": "Claude Code",
+    "agentAffiliation": "Anthropic",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "#",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 44.994324292784505,
+    "test": 39.835908872694844
+  },
+  {
+    "agent": "Smolagents",
+    "agentAffiliation": "Huggingface",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://github.com/huggingface/smolagents",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 44.04705710324981,
+    "test": 39.58664235515742
+  },
+  {
+    "agent": "Codex",
+    "agentAffiliation": "OpenAI",
+    "model": "Qwen3.5-397B-A17B",
+    "modelAffiliation": "Tongyi Lab, Alibaba Group",
+    "code": "https://github.com/openai/codex",
+    "size": "397B",
+    "date": "Jul 02, 2026",
+    "dev": 38.01651085135577,
+    "test": 38.04990931027154
+  },
+  {
+    "agent": "DA-Agent",
+    "agentAffiliation": "CAS",
+    "model": "Kimi-K2.5",
+    "modelAffiliation": "Kimi",
+    "code": "https://github.com/yiyihum/da-code",
+    "size": "1T",
+    "date": "Jul 02, 2026",
+    "dev": 45.4883715092134,
+    "test": 37.11686475399766
+  },
+  {
+    "agent": "Codex",
+    "agentAffiliation": "OpenAI",
+    "model": "Claude Sonnet 4.6",
+    "modelAffiliation": "Anthropic",
+    "code": "https://github.com/openai/codex",
+    "size": "UNK",
+    "date": "Jul 02, 2026",
+    "dev": 32.94143653772708,
+    "test": 29.618982353635655
+  }
+]

@@ -7,7 +7,7 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "320B",
     "date": "Sep 28, 2026",
-    "dev": 49.98859798863599,
+    "dev": 49.88493831769979,
     "test": 45.71140708138168
   },
   {
@@ -18,7 +18,7 @@
     "code": "https://aiwork.dtagi.cn/home",
     "size": "1T",
     "date": "Sep 7, 2026",
-    "dev": 46.29456331316369,
+    "dev": 46.292274730685776,
     "test": 45.04125060633375
   },
   {
@@ -29,7 +29,7 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 47.29913471701245,
+    "dev": 47.33236234374378,
     "test": 44.79103068717215
   },
   {
@@ -40,7 +40,7 @@
     "code": "https://github.com/openai/codex",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 48.47852727420957,
+    "dev": 48.47744775417282,
     "test": 44.481015116682705
   },
   {
@@ -51,7 +51,7 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 48.26924159575802,
+    "dev": 48.26866134578866,
     "test": 44.370898760514734
   },
   {
@@ -62,7 +62,7 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "UNK",
     "date": "Jul 02, 2026",
-    "dev": 47.93424261687173,
+    "dev": 47.96749183400379,
     "test": 43.110358541770175
   },
   {
@@ -84,7 +84,7 @@
     "code": "#",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 40.21621566238811,
+    "dev": 40.182340323634726,
     "test": 42.26365783448155
   },
   {
@@ -95,7 +95,7 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 44.08906769729178,
+    "dev": 44.08872225088002,
     "test": 42.09006402251591
   },
   {
@@ -106,7 +106,7 @@
     "code": "#",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 44.994324292784505,
+    "dev": 44.99369817116319,
     "test": 39.835908872694844
   },
   {
@@ -117,7 +117,7 @@
     "code": "https://github.com/huggingface/smolagents",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 44.04705710324981,
+    "dev": 44.04643098162849,
     "test": 39.58664235515742
   },
   {
@@ -128,7 +128,7 @@
     "code": "https://github.com/openai/codex",
     "size": "397B",
     "date": "Jul 02, 2026",
-    "dev": 38.01651085135577,
+    "dev": 38.08426152886254,
     "test": 38.04990931027154
   },
   {
@@ -139,7 +139,7 @@
     "code": "https://github.com/yiyihum/da-code",
     "size": "1T",
     "date": "Jul 02, 2026",
-    "dev": 45.4883715092134,
+    "dev": 45.483713560557455,
     "test": 37.11686475399766
   },
   {
