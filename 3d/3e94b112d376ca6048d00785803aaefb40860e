@@ -1,0 +1,18 @@
+public/leaderboard-versions.json
+  h_90fd55551cd52a 2,4-22,27,36,56,74,93
+public/leaderboard.json
+  h_90fd55551cd52a 10,21,32,43,54,65,76,87,98,109,120,131,142,153
+public/leaderboards/v1.2.1.json
+  h_90fd55551cd52a 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "3d3e94b112d376ca6048d00785803aaefb40860e",
+  "prompts": {},
+  "humans": {
+    "h_90fd55551cd52a": {
+      "author": "wendaizhou <wendaizhou.wdz@antgroup.com>"
+    }
+  }
+}

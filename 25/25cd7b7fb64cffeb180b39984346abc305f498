@@ -1,0 +1,22 @@
+src/views/Home.vue
+  s_eb53986ddb528c::t_341fe9f1a89088 69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "2525cd7b7fb64cffeb180b39984346abc305f498",
+  "prompts": {},
+  "sessions": {
+    "s_eb53986ddb528c": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "54f1395f-c28d-4949-9ef1-10d6d942bac0",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "wendaizhou <wendaizhou.wdz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_341fe9f1a89088": 14
+  }
+}

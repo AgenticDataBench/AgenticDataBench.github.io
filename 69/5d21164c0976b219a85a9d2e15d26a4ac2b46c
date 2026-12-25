@@ -1,0 +1,27 @@
+public/leaderboard.json
+  s_3ff30ad4892acf::t_3e596f61cf9ad4 10,21,32,43,54,65,87,98,109,120,131,142
+public/leaderboards/v1.2.3.json
+  s_3ff30ad4892acf::t_3e596f61cf9ad4 1-156
+public/leaderboard-versions.json
+  s_3ff30ad4892acf::t_032eccb248c4bc 2,4-23,28,38,56,74,94,112,131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "695d21164c0976b219a85a9d2e15d26a4ac2b46c",
+  "prompts": {},
+  "sessions": {
+    "s_3ff30ad4892acf": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "6b5c0e84-8c60-4a03-bde2-c13ba1774600",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "wendaizhou <wendaizhou.wdz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_032eccb248c4bc": 2,
+    "t_3e596f61cf9ad4": 2
+  }
+}

@@ -1,0 +1,22 @@
+public/leaderboard-versions.json
+  s_eb53986ddb528c::t_8cf372ee7f0fff 10-11,13-16,30-31,33-34,49,51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "242906408241f79ea34e46b76982d0fd5a810bae",
+  "prompts": {},
+  "sessions": {
+    "s_eb53986ddb528c": {
+      "agent_id": {
+        "tool": "antigravity",
+        "id": "54f1395f-c28d-4949-9ef1-10d6d942bac0",
+        "model": "gemini-4-neon-xhigh"
+      },
+      "human_author": "wendaizhou <wendaizhou.wdz@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8cf372ee7f0fff": 11
+  }
+}

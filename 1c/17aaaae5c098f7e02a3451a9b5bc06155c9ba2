@@ -1,0 +1,16 @@
+public/leaderboard-versions.json
+  h_90fd55551cd52a 43,46,56,63,66,74,81,84,86
+src/views/Home.vue
+  h_90fd55551cd52a 264-267
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "1c17aaaae5c098f7e02a3451a9b5bc06155c9ba2",
+  "prompts": {},
+  "humans": {
+    "h_90fd55551cd52a": {
+      "author": "wendaizhou <wendaizhou.wdz@antgroup.com>"
+    }
+  }
+}
